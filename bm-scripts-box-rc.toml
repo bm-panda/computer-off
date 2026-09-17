@@ -2,7 +2,7 @@
 id = "ffb84c1e-44fc-4688-ae6c-aa97bfd10fd8"              
 name = "关闭计算机"                                    
 desc = "Windows关机脚本、配合不忙脚本盒子可实现快速定时关闭计算机"                                  
-version = "0.0.1"                                        
+version = "1.0.0"                                        
 icon = "gj.png"   
 
 [bmscriptsbox.runtime]
@@ -19,9 +19,9 @@ targets = ["background"]
 
 [bmscriptsbox.triggers.shortcut]                          
 enabled = true                                  
-input_type = ""                                 
 
-
+[bmscriptsbox.schedule]
+enabled = true   
 
 
 
